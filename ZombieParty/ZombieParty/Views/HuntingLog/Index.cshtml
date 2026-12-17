@@ -1,6 +1,6 @@
-﻿@model IEnumerable<HuntingLog>
+@model IEnumerable<HuntingLog>
 
-﻿<div class="container p-3">
+<div class="container p-3">
     <div class="row pt-4">
         <div class="col-10">
             <h2 class="text-primary">Hunting Log</h2>
@@ -16,8 +16,9 @@
     <table class="table table-bordered table-striped" style="width:100%">
         <thead class="bg-dark text-white">
             <tr>
+                @* S23 Labo 1 - PARTIE 2 : DisplayNameFor pour utiliser la traduction [Display] du modèle *@
                 <th>
-                    Title
+                    @Html.DisplayNameFor(model => model.Title)
                 </th>
                 <th></th>
             </tr>

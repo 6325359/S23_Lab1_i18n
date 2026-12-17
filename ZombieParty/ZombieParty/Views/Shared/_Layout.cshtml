@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -56,6 +56,10 @@
                             </ul>
                         </li>
                     </ul>
+                    @* S23 Labo 1 - PARTIE 1 : Commutateur de langue aligné à droite dans la barre de navigation *@
+                    <div class="col-md-2 text-right">
+                        @await Html.PartialAsync("_SelectLanguage")
+                    </div>
                 </div>
             </div>
         </nav>

@@ -1,6 +1,6 @@
-﻿@model IEnumerable<ZombieType>
+@model IEnumerable<ZombieType>
 
-﻿<div class="container p-3">
+<div class="container p-3">
     <div class="row pt-4">
         <div class="col-10">
             <h2 class="text-primary">Zombie Type</h2>
@@ -16,11 +16,12 @@
     <table class="table table-bordered table-striped" style="width:100%">
         <thead class="bg-dark text-white">
             <tr>
+                @* S23 Labo 1 - PARTIE 2 : DisplayNameFor pour utiliser les traductions [Display] du modèle *@
                 <th>
-                    Type Name
+                    @Html.DisplayNameFor(model => model.TypeName)
                 </th>
                 <th class="text-center">
-                    Type Point
+                    @Html.DisplayNameFor(model => model.Point)
                 </th>
                 <th></th>
             </tr>

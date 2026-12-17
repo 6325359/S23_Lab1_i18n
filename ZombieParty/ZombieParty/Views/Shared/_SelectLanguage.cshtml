@@ -1,0 +1,31 @@
+@* =====================================================================
+   S23 Labo 1 - PARTIE 1 : Vue partielle du commutateur de langue
+   Affiche une liste déroulante des langues supportées (Program.cs).
+   Lors d'un changement, le formulaire soumet en POST vers Home/SetLanguage.
+   ===================================================================== *@
+@using Microsoft.AspNetCore.Builder
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Microsoft.Extensions.Options
+@inject IOptions<RequestLocalizationOptions> LocOptions
+@{
+    // Récupère la culture active de la requête HTTP courante
+    var requestCulture = Context.Features.Get<Microsoft.AspNetCore.Localization.IRequestCultureFeature>();
+
+    // Transforme les cultures supportées en éléments de liste déroulante (Value = "fr-CA", Text = "français (Canada)")
+    var cultureItems = LocOptions.Value.SupportedUICultures
+        .Select(c => new SelectListItem { Value = c.Name, Text = c.NativeName })
+        .ToList();
+}
+<div style="display: inline-block; vertical-align: middle;">
+    @* returnUrl permet de recharger la page exacte sur laquelle se trouvait l'utilisateur *@
+    <form id="selectLanguage" asp-controller="Home"
+          asp-action="SetLanguage" asp-route-returnUrl="@Context.Request.Path@Context.Request.QueryString"
+          method="post" class="form-horizontal" role="form">
+        <div class="form-group" style="margin-bottom:0">
+            @* onchange soumet automatiquement le formulaire dès qu'une autre langue est choisie *@
+            <select onchange="this.form.submit()" name="culture" class="form-control btn btn-dark"
+                    asp-for="@requestCulture.RequestCulture.UICulture.Name" asp-items="cultureItems">
+            </select>
+        </div>
+    </form>
+</div>

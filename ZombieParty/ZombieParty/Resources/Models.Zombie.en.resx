@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- S23 Labo 1 - Traductions anglaises du modèle Zombie -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+    <comment>Nom du zombie</comment>
+  </data>
+  <data name="ShortDesc" xml:space="preserve">
+    <value>Summary</value>
+    <comment>Description courte</comment>
+  </data>
+  <data name="Point" xml:space="preserve">
+    <value>Point</value>
+    <comment>Points du zombie</comment>
+  </data>
+  <data name="Force" xml:space="preserve">
+    <value>Force level</value>
+    <comment>Niveau de force</comment>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Photo</value>
+    <comment>Image du zombie</comment>
+  </data>
+  <data name="ZombieType" xml:space="preserve">
+    <value>Type</value>
+    <comment>Type de zombie</comment>
+  </data>
+  <data name="HuntingLogs" xml:space="preserve">
+    <value>Hunting Logs</value>
+    <comment>Journaux de chasse associés</comment>
+  </data>
+  <data name="ValidationRequired" xml:space="preserve">
+    <value>{0} is required.</value>
+    <comment>Champ obligatoire</comment>
+  </data>
+  <data name="ValidationRange" xml:space="preserve">
+    <value>{0} requires a value between {1} and {2}.</value>
+    <comment>Valeur hors intervalle [min, max]</comment>
+  </data>
+  <data name="ValidationStringMax" xml:space="preserve">
+    <value>{0} must have maximum {1} characters.</value>
+    <comment>Longueur maximale dépassée</comment>
+  </data>
+  <data name="ValidationStringMinMax" xml:space="preserve">
+    <value>{0} must have between {2} and {1} characters.</value>
+    <comment>Longueur entre min ({2}) et max ({1})</comment>
+  </data>
+</root>
